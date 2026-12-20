@@ -1,0 +1,111 @@
+body{
+    background: #101827;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container{
+      
+    max-width: 800px;
+    margin: 0 auto;
+
+}
+.card1{
+    
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 15px;
+    margin-top: 10%;
+
+
+}
+
+
+.card1 h1{
+    color: #4ADE80;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.card1 p{
+  color: #94A3B8;
+    margin-top: 0;
+    font-size: 16px;
+}
+
+.card1{
+    color:#94A3B8;
+}
+
+.card2{
+    background-color: #1E293B;
+    padding: 15px;
+    border-radius: 15px;
+   
+}
+
+.card2 label{
+    color: white;
+    
+}
+
+.card2 input{
+     background-color: #334155;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    color: #FFFFFF;
+     width: 100%;
+    box-sizing: border-box;
+}
+
+.card2 button {
+    background-color: #4ADE80;
+    color: #101827;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.resultado {
+    background-color: #263B35;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+    color: #4ADE80;
+      display: none;
+}
+
+@media screen and (max-width: 600px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .card1 {
+        padding: 10px;
+        margin-top: 10%;
+    }
+
+    .card1 h1 {
+        font-size: 25px;
+    }
+
+    .card1 p {
+        font-size: 14px;
+    }
+
+    .card2 {
+        padding: 15px;
+    }
+
+    .card2 input {
+        width: 100%;
+    }
+
+}
